@@ -1,6 +1,6 @@
 cask "monoflick-companion" do
-  version "1.5.0"
-  sha256 "4042149f4e9203a1a1d96c0fbbaa28ae93c8874bd88c577e7068a80d5b292826"
+  version "1.6.0"
+  sha256 "9e921190895e3325f72111d882fb485d499e440594984438015ae5488bf0f7f6"
 
   url "https://github.com/foo-tec/monoflick-releases/releases/download/v#{version}/MonoFlick-Companion-#{version}.dmg"
   name "MonoFlick Companion"
